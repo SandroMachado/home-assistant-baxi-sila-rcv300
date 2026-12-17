@@ -47,7 +47,7 @@ Apply each section and reboot the gateway after changing its settings.
 
 1. In HACS, open **Integrations**.
 2. Open the menu and choose **Custom repositories**.
-3. Add this GitHub repository as an **Integration**.
+3. Add `https://github.com/SandroMachado/home-assistant-baxi-sila-rcv300` as an **Integration**.
 4. Install **Baxi Sila RCV 300 (Modbus ASCII)** and restart Home Assistant.
 
 ### Manual installation
@@ -89,20 +89,6 @@ Enable debug logging if more detail is required:
 logger:
   logs:
     custom_components.baxi_sila_ascii: debug
-```
-
-## Development
-
-Run the protocol tests without installing Home Assistant:
-
-```bash
-python test_protocol.py
-```
-
-An optional, read-only live test is available when the gateway is reachable:
-
-```bash
-python test_protocol.py --live --host 192.168.1.174 --port 8899
 ```
 
 ## Disclaimer

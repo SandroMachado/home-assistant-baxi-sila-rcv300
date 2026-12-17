@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="Ventilation fan">
+  <rect width="256" height="256" rx="52" fill="#0072bc"/>
+  <circle cx="128" cy="128" r="23" fill="#fff"/>
+  <path fill="#fff" d="M128 27c27 0 47 17 47 40 0 22-18 39-47 61-13-25-20-50-14-73 4-17 9-28 14-28Z"/>
+  <path fill="#fff" d="M215 179c-14 24-39 34-59 22-19-11-25-35-28-73 28 1 54 7 70 24 12 12 18 22 17 27Z"/>
+  <path fill="#fff" d="M41 179c-14-24-9-51 11-63 19-11 43-4 76 12-15 24-33 43-55 49-16 5-28 5-32 2Z"/>
+</svg>
