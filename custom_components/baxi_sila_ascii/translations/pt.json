@@ -1,0 +1,21 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Ligar à Baxi Sila RCV 300",
+        "description": "O W610 deve estar em TCP transparente, 19200 8N2.",
+        "data": {
+          "host": "Endereço IP do W610",
+          "port": "Porta TCP",
+          "slave": "Endereço Modbus"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Não foi possível obter uma resposta Modbus ASCII da VMC."
+    },
+    "abort": {
+      "already_configured": "Este dispositivo já está configurado."
+    }
+  }
+}

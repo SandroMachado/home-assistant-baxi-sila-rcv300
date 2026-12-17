@@ -1,0 +1,21 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connect to Baxi Sila RCV 300",
+        "description": "The W610 must use transparent TCP mode and 19200 8N2.",
+        "data": {
+          "host": "W610 IP address",
+          "port": "TCP port",
+          "slave": "Modbus address"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "No Modbus ASCII response was received from the unit."
+    },
+    "abort": {
+      "already_configured": "This device is already configured."
+    }
+  }
+}
