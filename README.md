@@ -1,6 +1,6 @@
 # Baxi Sila RCV 300 for Home Assistant
 
-Unofficial Home Assistant custom integration for the **Baxi Sila RCV 300** heat-recovery ventilation unit. It communicates over **Modbus ASCII** through a transparent TCP-to-RS-485 gateway such as the PUSR/USR-W610.
+Unofficial Home Assistant custom integration for the **[Baxi Sila RCV 300](https://www.baxi.pt/profissionais/produtos/ventilacao/mural/sila-rcv-300)** heat-recovery ventilation unit. It communicates over **Modbus ASCII** through a transparent TCP-to-RS-485 gateway such as the PUSR/USR-W610.
 
 The integration is local-only: no cloud service or external account is required.
 

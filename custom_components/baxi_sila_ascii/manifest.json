@@ -8,7 +8,7 @@
     "@SandroMachado"
   ],
   "config_flow": true,
-  "documentation": "https://www.baxi.pt/profissionais/produtos/ventilacao/mural/sila-rcv-300",
+  "documentation": "https://github.com/SandroMachado/home-assistant-baxi-sila-rcv300",
   "integration_type": "device",
   "iot_class": "local_polling",
   "issue_tracker": "https://github.com/SandroMachado/home-assistant-baxi-sila-rcv300/issues",
